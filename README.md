@@ -13,7 +13,7 @@
 
 - 🤝 I’m looking for help with **SHOPPIG CART APPLICATION**
 
-- 👨💻 All of my projects are available at [https://naveenmariopereradev02.github.io/]((https://naveenmariopereradev02.github.io/))
+- 👨‍💻 All of my projects are available on [my portfolio](https://naveenmariopereradev02.github.io/)
 
 - 📫 How to reach me **naveenmarioperera04@gmail.com**
 
